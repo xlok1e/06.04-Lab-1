@@ -1,0 +1,242 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ontologies/music#"
+     xml:base="http://www.semanticweb.org/ontologies/music"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ontologies/music"/>
+
+    <!-- Classes -->
+    <owl:Class rdf:about="#Трек"/>
+    <owl:Class rdf:about="#Исполнитель"/>
+    <owl:Class rdf:about="#Группа">
+        <rdfs:subClassOf rdf:resource="#Исполнитель"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Солист">
+        <rdfs:subClassOf rdf:resource="#Исполнитель"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Жанр"/>
+    <owl:Class rdf:about="#Год"/>
+    <owl:Class rdf:about="#Тема"/>
+    <owl:Class rdf:about="#Альбом"/>
+
+    <!-- Object Properties -->
+    <owl:ObjectProperty rdf:about="#исполняется">
+        <rdfs:domain rdf:resource="#Трек"/>
+        <rdfs:range rdf:resource="#Исполнитель"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="#имеетЖанр">
+        <rdfs:domain rdf:resource="#Трек"/>
+        <rdfs:range rdf:resource="#Жанр"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="#выпущенВ">
+        <rdfs:domain rdf:resource="#Трек"/>
+        <rdfs:range rdf:resource="#Год"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="#имеетТему">
+        <rdfs:domain rdf:resource="#Трек"/>
+        <rdfs:range rdf:resource="#Тема"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="#содержитсяВ">
+        <rdfs:domain rdf:resource="#Трек"/>
+        <rdfs:range rdf:resource="#Альбом"/>
+    </owl:ObjectProperty>
+
+    <!-- Жанры -->
+    <owl:NamedIndividual rdf:about="#Рок">
+        <rdf:type rdf:resource="#Жанр"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Поп">
+        <rdf:type rdf:resource="#Жанр"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Рэп">
+        <rdf:type rdf:resource="#Жанр"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Альтернатива">
+        <rdf:type rdf:resource="#Жанр"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Электроника">
+        <rdf:type rdf:resource="#Жанр"/>
+    </owl:NamedIndividual>
+
+    <!-- Темы -->
+    <owl:NamedIndividual rdf:about="#Любовь">
+        <rdf:type rdf:resource="#Тема"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Протест">
+        <rdf:type rdf:resource="#Тема"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Судьба">
+        <rdf:type rdf:resource="#Тема"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Веселье">
+        <rdf:type rdf:resource="#Тема"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Одиночество">
+        <rdf:type rdf:resource="#Тема"/>
+    </owl:NamedIndividual>
+
+    <!-- Годы -->
+    <owl:NamedIndividual rdf:about="#1988">
+        <rdf:type rdf:resource="#Год"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#2000">
+        <rdf:type rdf:resource="#Год"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#2010">
+        <rdf:type rdf:resource="#Год"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#2015">
+        <rdf:type rdf:resource="#Год"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#2020">
+        <rdf:type rdf:resource="#Год"/>
+    </owl:NamedIndividual>
+
+    <!-- Альбомы -->
+    <owl:NamedIndividual rdf:about="#ГруппаКровиАльбом">
+        <rdf:type rdf:resource="#Альбом"/>
+    </owl:NamedIndividual>
+
+    <!-- Исполнители -->
+    <owl:NamedIndividual rdf:about="#Кино">
+        <rdf:type rdf:resource="#Группа"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#ВикторЦой">
+        <rdf:type rdf:resource="#Солист"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Би2">
+        <rdf:type rdf:resource="#Группа"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Земфира">
+        <rdf:type rdf:resource="#Солист"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Сплин">
+        <rdf:type rdf:resource="#Группа"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Моргенштерн">
+        <rdf:type rdf:resource="#Солист"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#ЛюбэКорни">
+        <rdf:type rdf:resource="#Группа"/>
+    </owl:NamedIndividual>
+
+    <!-- Треки -->
+    <owl:NamedIndividual rdf:about="#ГруппаКрови">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#Кино"/>
+        <имеетЖанр rdf:resource="#Рок"/>
+        <выпущенВ rdf:resource="#1988"/>
+        <имеетТему rdf:resource="#Судьба"/>
+        <содержитсяВ rdf:resource="#ГруппаКровиАльбом"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#ПачкаСигарет">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#Кино"/>
+        <имеетЖанр rdf:resource="#Рок"/>
+        <выпущенВ rdf:resource="#1988"/>
+        <имеетТему rdf:resource="#Одиночество"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Компромисс">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#Би2"/>
+        <имеетЖанр rdf:resource="#Рок"/>
+        <выпущенВ rdf:resource="#2000"/>
+        <имеетТему rdf:resource="#Протест"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Полковнику">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#Би2"/>
+        <имеетЖанр rdf:resource="#Рок"/>
+        <выпущенВ rdf:resource="#2000"/>
+        <имеетТему rdf:resource="#Любовь"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Искала">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#Земфира"/>
+        <имеетЖанр rdf:resource="#Альтернатива"/>
+        <выпущенВ rdf:resource="#2000"/>
+        <имеетТему rdf:resource="#Любовь"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Выхода_Нет">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#Сплин"/>
+        <имеетЖанр rdf:resource="#Рок"/>
+        <выпущенВ rdf:resource="#2000"/>
+        <имеетТему rdf:resource="#Протест"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Орбит_Без_Сахара">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#Сплин"/>
+        <имеетЖанр rdf:resource="#Рок"/>
+        <выпущенВ rdf:resource="#2000"/>
+        <имеетТему rdf:resource="#Веселье"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Легенда">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#Моргенштерн"/>
+        <имеетЖанр rdf:resource="#Рэп"/>
+        <выпущенВ rdf:resource="#2020"/>
+        <имеетТему rdf:resource="#Веселье"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Кадиллак">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#Моргенштерн"/>
+        <имеетЖанр rdf:resource="#Рэп"/>
+        <выпущенВ rdf:resource="#2020"/>
+        <имеетТему rdf:resource="#Веселье"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Бэйби">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#Земфира"/>
+        <имеетЖанр rdf:resource="#Поп"/>
+        <выпущенВ rdf:resource="#2015"/>
+        <имеетТему rdf:resource="#Любовь"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Шаман">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#ЛюбэКорни"/>
+        <имеетЖанр rdf:resource="#Электроника"/>
+        <выпущенВ rdf:resource="#2010"/>
+        <имеетТему rdf:resource="#Судьба"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="#Романс">
+        <rdf:type rdf:resource="#Трек"/>
+        <исполняется rdf:resource="#Сплин"/>
+        <имеетЖанр rdf:resource="#Альтернатива"/>
+        <выпущенВ rdf:resource="#2010"/>
+        <имеетТему rdf:resource="#Любовь"/>
+    </owl:NamedIndividual>
+
+</rdf:RDF>
